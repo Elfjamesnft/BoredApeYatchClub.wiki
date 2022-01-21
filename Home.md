@@ -1,0 +1,2 @@
+Welcome to the BoredApeYatchClub wiki!
+So here we are now in 2022 and lots of things are happening in this year initial period. A lot of new NFT projects are coming also some huge projects have became Sky Rockets like Bored Ape Yatch Club. This club is considered as the Millionaire club. So many artist like Eminem, Post Melon and the list goes on have Apes. The best thing about this community is they are united and motivated. The highest price for an Bored Ape #2087 – 769 ETH ~ $2.3 Million USD. 
